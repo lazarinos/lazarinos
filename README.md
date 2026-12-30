@@ -1,9 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=200&section=header&text=Fernando%20Ccolla%20Lazarinos&fontSize=38&fontColor=f0f6fc&fontAlignY=38&desc=Software%20%26%20Systems%20Engineering%20%C2%B7%20UNAJ&descSize=16&descColor=8b949e&descAlignY=58" alt="Banner de Fernando Ccolla Lazarinos" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%C2%B7+Databases+%C2%B7+Document+Automation;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+PostgreSQL" alt="Enfoque técnico" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" alt="Fernando Ccolla Lazarinos — Software and Systems Engineering" width="100%" />
+  </picture>
 </div>
 
 ## Sobre mí
@@ -16,9 +16,9 @@ Trabajo principalmente con **TypeScript**, **Python** y **Rust**, priorizando ar
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,php,lua,html,css,nextjs,react,nodejs,tauri,flask,postgres,prisma,git,github,linux,powershell&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,php,lua,html,css,nextjs,react,nodejs,tauri,flask,postgres,prisma,git,github,linux,powershell&theme=light&perline=10" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,rust,php,lua,html,css,nextjs,react,nodejs,tauri,flask,postgres,prisma,git,github,linux,powershell&theme=dark&perline=10" alt="Stack técnico" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Stack técnico de Fernando Ccolla Lazarinos" width="100%" />
   </picture>
 </div>
 
