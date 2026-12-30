@@ -17,7 +17,6 @@ Final-year Software & Systems Engineering student focused on **full-stack web ap
 | :--- | :--- | :--- |
 | [**SIG-IPERC UNAJ**](https://github.com/lazarinos/sig-iperc-unaj) | `TypeScript` `Next.js` `Prisma` `PostgreSQL` | Integrated Occupational Safety & Health (SG-SST) and IPERC matrix management platform for UNAJ (ISO 45001 / Ley N.° 29783), with corrective actions, document control, and Excel/PDF export. |
 | [**Fotobiorreactor CO₂ UNAJ**](https://github.com/lazarinos/fotobiorreactor-co2-unaj) | `Python` `JavaScript` `NumPy/SciPy` | Bio-computational bubble-column photobioreactor simulator for CO₂ biofixation featuring coupled kinetic modeling, Sobol sensitivity analysis, evolutionary optimization, and an [interactive web demo](https://fotobiorreactor-unaj.pages.dev/). |
-| [**Encuesta Alertas de Red**](https://github.com/lazarinos/encuesta-alertas-red) | `HTML` `JavaScript` | Interactive research instrument for evaluating user comprehension of home-network security alerts (UNAJ thesis). |
 | [**Soluciones Informáticas del Altiplano**](https://github.com/lazarinos/soluciones-informaticas-altiplano) | `JavaScript` `HTML` `CSS` | Corporate web portal built for an IT services firm in Juliaca (EPISS / UNAJ). |
 
 #### Selected Private & Research Work
