@@ -1,0 +1,11 @@
+<svg width="430" height="190" viewBox="0 0 430 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Stats">
+  <style>
+    .title { font: 700 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .label { font: 500 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #64748B; }
+    .val { font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #2563EB; }
+  </style>
+  <rect x="0.5" y="0.5" width="429" height="189" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="24" y="34" class="title">GitHub Stats · @lazarinos</text>
+  <line x1="24" y1="45" x2="406" y2="45" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="24" y="66" class="label">Total Contributions (1y)</text><text x="406" y="66" text-anchor="end" class="val">3287</text><text x="24" y="90" class="label">Commits</text><text x="406" y="90" text-anchor="end" class="val">3130</text><text x="24" y="114" class="label">Pull Requests</text><text x="406" y="114" text-anchor="end" class="val">142</text><text x="24" y="138" class="label">Public Repositories</text><text x="406" y="138" text-anchor="end" class="val">4</text><text x="24" y="162" class="label">Stars Earned</text><text x="406" y="162" text-anchor="end" class="val">0</text>
+</svg>
